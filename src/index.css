@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Dancing+Script:wght@600;700&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --red: #E8472A;
+  --red-dark: #C93D22;
+  --navy: #1A1A2E;
+  --navy-dark: #16213E;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #ffffff;
+  color: #111111;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-heading { font-family: 'Syne', sans-serif; }
+.font-sans { font-family: 'DM Sans', sans-serif; }
+.font-script { font-family: 'Dancing Script', cursive; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f5f5f5; }
+::-webkit-scrollbar-thumb { background: #E8472A; border-radius: 3px; }
